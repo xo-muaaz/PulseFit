@@ -1,0 +1,122 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | PulseFit</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a href="index.html" class="logo">PULSE<span>FIT</span></a>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+    <section class="contact-hero">
+        <p class="subtitle">WE ARE HERE TO HELP</p>
+        <h1>CONTACT <span>US</span></h1>
+        <p>
+            Have questions about memberships or training?
+            Get in touch with our team.
+        </p>
+    </section>
+    <section class="contact-section">
+        <div class="contact-info">
+            <h2>GET IN TOUCH</h2>
+            <p>
+                We would love to hear from you.
+                Contact us for membership information,
+                training programs or general inquiries.
+            </p>
+            <div class="contact-detail">
+                <h3>OUR ADDRESS</h3>
+                <p>
+                    PulseFit Fitness Centre<br>
+                    Faisalabad, Pakistan (demo location)
+                </p>
+            </div>
+            <div class="contact-detail">
+                <h3>PHONE NUMBER</h3>
+                <p>+92 321 5504702</p>
+                <p>+92 323 8877225</p>
+                <p>+92 305 9792541</p>
+            </div>
+            <div class="contact-detail">
+                <h3>EMAIL ADDRESS</h3>
+                <p>afnanyt755@gmail.com</p>
+                <p>hassaanshahzad1245@gmail.com</p>
+                <p>muaazahmad0324@gmail.com</p>
+            </div>
+            <div class="contact-detail">
+                <h3>OPENING HOURS</h3>
+                <p>
+                    Monday - Saturday: 6 AM - 10 PM<br>
+                    Sunday: 8 AM - 6 PM
+                </p>
+            </div>
+        </div>
+        <div class="contact-form">
+            <h2>SEND US A MESSAGE</h2>
+            <p class="form-note">Demo form: messages are not sent to a server.</p>
+            <form action="#" method="post" onsubmit="document.getElementById('form-status').textContent = 'Form validated successfully. This is a demo; no message was sent.'; return false;">
+                <label for="name">Full Name</label>
+                <input type="text"
+                       id="name"
+                       name="name"
+                       placeholder="Enter your name"
+                       required>
+                <label for="email">Email Address</label>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+                <label for="subject">Subject</label>
+                <input type="text"
+                       id="subject"
+                       name="subject"
+                       placeholder="Enter subject"
+                       required>
+                <label for="message">Your Message</label>
+                <textarea id="message"
+                          name="message"
+                          rows="5"
+                          placeholder="Write your message here..."
+                          required></textarea>
+                <button type="submit" class="btn">
+                    SEND MESSAGE
+                </button>
+                <p id="form-status" role="status" class="form-note"></p>
+            </form>
+        </div>
+    </section>
+    <section class="map-section" aria-labelledby="map-heading">
+        <p class="subtitle">FIND US</p>
+        <h2 id="map-heading">OUR LOCATION</h2>
+        <p class="map-description">Explore our demonstration location in Faisalabad, Pakistan.</p>
+        <iframe
+            class="location-map"
+            src="https://maps.google.com/maps?q=Faisalabad%2C%20Pakistan&amp;z=13&amp;output=embed"
+            title="Google Maps showing Faisalabad, Pakistan"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+        <p class="map-note">This is a city-level demonstration map, not a verified gym address.</p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Faisalabad%2C%20Pakistan"
+           class="btn" target="_blank" rel="noopener noreferrer">
+            OPEN IN GOOGLE MAPS
+        </a>
+    </section>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 PulseFit Fitness Centre. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
